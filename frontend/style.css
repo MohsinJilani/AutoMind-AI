@@ -1,8 +1,10 @@
 body {
   margin: 0;
-  font-family: Arial;
-  background: #0f0f0f;
-  color: white;
+  font-family: Inter, Arial, sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(59, 130, 246, 0.28), transparent 28%),
+    linear-gradient(135deg, #08111f 0%, #101d33 48%, #111827 100%);
+  color: #e5eefc;
 }
 
 .app {
@@ -13,8 +15,21 @@ body {
 /* SIDEBAR */
 .sidebar {
   width: 220px;
-  background: #111;
+  background: rgba(10, 16, 30, 0.84);
   padding: 20px;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar h2 {
+  margin-top: 0;
+}
+
+.sidebar-card {
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  line-height: 1.5;
 }
 
 /* CHAT AREA */
@@ -37,22 +52,31 @@ body {
   padding: 10px;
   border-radius: 10px;
   max-width: 70%;
+  white-space: pre-wrap;
 }
 
 .user {
-  background: #2563eb;
+  background: linear-gradient(135deg, #2563eb, #60a5fa);
   margin-left: auto;
 }
 
 .ai {
-  background: #22c55e;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.meta {
+  margin-top: 6px;
+  font-size: 12px;
+  opacity: 0.8;
 }
 
 /* INPUT */
 .input-bar {
   display: flex;
   padding: 10px;
-  background: #1a1a1a;
+  background: rgba(8, 15, 28, 0.9);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 input {
@@ -60,15 +84,17 @@ input {
   padding: 12px;
   border: none;
   outline: none;
-  background: #2a2a2a;
-  color: white;
+  background: rgba(255, 255, 255, 0.08);
+  color: #e5eefc;
   border-radius: 6px;
 }
 
 button {
   margin-left: 10px;
   padding: 12px 16px;
-  background: orange;
+  background: linear-gradient(135deg, #f59e0b, #fb7185);
   border: none;
   cursor: pointer;
+  color: white;
+  border-radius: 8px;
 }

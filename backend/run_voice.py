@@ -1,5 +1,6 @@
-from voice.voice_assistant import AutoMindVoiceAI
+from voice_cli import AutoMindVoiceCLI
 
-app = AutoMindVoiceAI()
+
+app = AutoMindVoiceCLI()
 
 app.run()

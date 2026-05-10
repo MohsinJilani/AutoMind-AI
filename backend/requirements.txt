@@ -16,3 +16,5 @@ webdriver-manager
 python-multipart
 pydantic
 aiofiles
+httpx
+pytest

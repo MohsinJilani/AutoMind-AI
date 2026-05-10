@@ -1,5 +1,12 @@
-from core.ai_pipeline import AutoMindPipeline
+import uvicorn
 
-app = AutoMindPipeline()
+from utils.config import settings
 
-app.run()
+
+if __name__ == "__main__":
+	uvicorn.run(
+		"api.app:app",
+		host=settings.API_HOST,
+		port=settings.API_PORT,
+		reload=settings.DEBUG,
+	)
